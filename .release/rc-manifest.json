@@ -1,15 +1,21 @@
 {
-  "version": "1.0.32",
+  "version": "1.0.33",
   "rc": 1,
-  "branch": "rc/1.0.32-rc.1",
-  "baseMaster": "7c992838fb8de69efe0cec3d943a1382b26f6aaf",
+  "branch": "rc/1.0.33-rc.1",
+  "baseMaster": "cd8ff2c6dbeac12f1182df9e1107dc70648e8e45",
   "baseTag": "v1.0.32",
   "tasks": [
-    1761
+    18
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/ui-employee",
+  "taskCommits": {
+    "18": {
+      "source": "ec8e17ea99d524a21da9d84312905795c928f02d",
+      "rc": "6d7dba0d2be072163dee604f60ab57247fb6a453"
+    }
+  },
   "frozen": true,
   "repositories": {
-    "ControleOnline/ui-employee": "7c992838fb8de69efe0cec3d943a1382b26f6aaf"
+    "ControleOnline/ui-employee": "cd8ff2c6dbeac12f1182df9e1107dc70648e8e45"
   }
 }
